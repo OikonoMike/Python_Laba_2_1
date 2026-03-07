@@ -14,12 +14,12 @@ class FileTaskSource:
     def get_tasks(self) -> List[Task]:
         """Считает задачи из файла"""
         tasks = []
-        with open(self.filepath, 'r', encoding='utf-8') as f:
+        with open(self.filepath, 'r', encoding='utf-8') as f: # Открываем файл на чтение
             for line in f:
                 line = line.strip()
                 if not line:
-                    continue
-                data = json.loads(line)
+                    continue # Пропускаем пустые строки
+                data = json.loads(line) # Преобразуем строку в словарь
                 tasks.append(
                     Task(
                         id=int(data['id']),
@@ -40,7 +40,7 @@ class GeneratorTaskSource:
 
     def get_tasks(self) -> Iterable[Task]:
         """Генерируем задачи"""
-        for i in range(self.count):
+        for i in range(self.count): # Генерируем count задач
             yield Task(
                 id=random.randint(1000, 9999),
                 payload={'generated_id': i, 'value': random.randint(1, 100)}

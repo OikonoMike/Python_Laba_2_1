@@ -8,9 +8,9 @@ from src.logger import log_info, log_error
 def create_test_file(filepath: str) -> None:
     """Создаём тестовый файл с задачами для FileTaskSource"""
     test_data = [
-        "{'id': 1, 'payload': {'name': 'Задача 1'}}",
-        "{'id': 2, 'payload': {'name': 'Задача 2'}}",
-        "{'id': 3, 'payload': {'name': 'Задача 3'}}",
+        '{"id": 1, "payload": {"name": "Задача 1"}}',
+        '{"id": 2, "payload": {"name": "Задача 2"}}',
+        '{"id": 3, "payload": {"name": "Задача 3"}}',
     ]
     with open(filepath, 'w', encoding='utf-8') as f:
         f.write('\n'.join(test_data))

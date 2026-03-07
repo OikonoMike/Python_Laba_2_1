@@ -30,7 +30,7 @@ class TaskCollector:
                 tasks.extend(source.get_tasks())
             except Exception as e:
                 log_error(f'Ошибка при получении задач: {e}')
-                continue
+                continue # Продолжаем со следующим источником
         return tasks # Список всех задач из всех источников
 
     def get_sources_count(self) -> int:
