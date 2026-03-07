@@ -35,12 +35,12 @@ Python_Laba_2_1/
 
 ### Описание концептов
 
- `src/models.py` - Модель `Task` и контракт `TaskSource` (Protocol)
- `src/sources.py` - Три источника задач: из файла, генератор, API-заглушка 
- `src/collector.py` - Сборщик задач — проверяет контракт через `isinstance()` 
- `src/logger.py` - Логирование — записывает события в `src/shell.log` 
- `src/main.py` - Точка входа — демонстрирует работу всех компонентов 
- `tests/test_for_all.py` - Тесты для всех компонентов
+ - `src/models.py` - Модель `Task` и контракт `TaskSource` (Protocol)
+ - `src/sources.py` - Три источника задач: из файла, генератор, API-заглушка 
+ - `src/collector.py` - Сборщик задач — проверяет контракт через `isinstance()` 
+ - `src/logger.py` - Логирование — записывает события в `src/shell.log` 
+ - `src/main.py` - Точка входа — демонстрирует работу всех компонентов 
+ - `tests/test_for_all.py` - Тесты для всех компонентов
 
 
 ---
